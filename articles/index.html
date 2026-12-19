@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6V9QT5TWL8"></script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-6V9QT5TWL8');
+  </script>
+
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ARTICLES | AMAMI SOUDA</title>
+
+<style>
+
+:root {
+  --plum: #b86b8b;
+  --text: #1f1f1f;
+  --bg: #f8f7f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family:
+    "Yu Mincho",
+    "Hiragino Mincho ProN",
+    serif;
+  line-height: 2.2;
+  letter-spacing: 0.05em;
+}
+
+/* 強制文字色 */
+
+body,
+p,
+h1,
+h2,
+h3,
+li,
+div,
+span {
+  color: #1f1f1f !important;
+  opacity: 1 !important;
+}
+
+/* ダーク部分だけ白 */
+
+.dark,
+.dark p,
+.dark h2,
+.dark h3,
+.dark li,
+.dark div {
+  color: #f5f5f5 !important;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ナビ */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,255,255,0.97);
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 13px;
+  letter-spacing: 0.45em;
+  font-weight: bold;
+  color: #1f1f1f !important;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #1f1f1f !important;
+}
+
+.nav-links a:hover {
+  color: var(--plum) !important;
+}
+
+/* Hero */
+
+.hero {
+  padding: 200px 32px 120px;
+  background: var(--bg);
+}
+
+.hero-inner {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--plum) !important;
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 1.6;
+  font-weight: 300;
+  margin: 0 0 36px;
+  letter-spacing: 0.08em;
+  color: #111111 !important;
+}
+
+.lead {
+  max-width: 760px;
+  font-size: 16px;
+  color: #1f1f1f !important;
+}
+
+/* Section */
+
+.section {
+  padding: 100px 32px;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.section-title {
+  color: var(--plum) !important;
+  font-size: 11px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 1.8;
+  font-weight: 300;
+  margin-bottom: 48px;
+  color: #111111 !important;
+}
+
+h3 {
+  font-size: 22px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  font-weight: 300;
+  color: #111111 !important;
+}
+
+p {
+  font-size: 15px;
+  line-height: 2.2;
+  color: #1f1f1f !important;
+}
+
+/* Dark */
+
+.dark {
+  background: #080808;
+}
+
+/* Lists */
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  padding: 20px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  font-size: 15px;
+}
+
+/* Cards */
+
+.grid {
+  display: grid;
+  gap: 30px;
+}
+
+.card {
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 40px;
+  background: #ffffff;
+}
+
+.card-label {
+  color: var(--plum) !important;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+/* Menu */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.price {
+  font-size: 30px;
+  color: var(--plum) !important;
+  margin: 20px 0;
+}
+
+/* CTA */
+
+.cta {
+  background: var(--bg);
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  color: var(--plum) !important;
+  border-bottom: 1px solid rgba(184,107,139,0.5);
+  padding-bottom: 8px;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* Footer */
+
+footer {
+  padding: 70px 32px;
+  text-align: center;
+  border-top: 1px solid rgba(0,0,0,0.08);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #666666 !important;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .nav-inner {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero {
+    padding: 170px 24px 90px;
+  }
+
+  .section {
+    padding: 80px 24px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+}
+/* CONSULTATION MENU 修正 */
+
+.menu-grid,
+.menu-grid h3,
+.menu-grid p,
+.menu-grid div,
+.menu-grid span,
+.menu-grid .card,
+.menu-grid .card-label {
+  color: #1f1f1f !important;
+  opacity: 1 !important;
+}
+
+.menu-grid .price {
+  color: #b86b8b !important;
+}
+</style>
+<style> .navbar{position:sticky!important;top:0;padding:0!important;z-index:1000!important} .navbar .nav-inner{max-width:1400px;flex-wrap:wrap;justify-content:center;gap:12px;padding:14px 20px} .navbar .nav-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 18px} .navbar .nav-links a{display:flex;flex-direction:column;align-items:center;line-height:1.5;font-size:11px;letter-spacing:.08em;text-align:center} .navbar .nav-links small{font-size:10px;letter-spacing:.02em;font-weight:normal;color:#806773} section[id],footer[id]{scroll-margin-top:180px} .site-contact a{overflow-wrap:anywhere} .site-contact button{font:inherit;cursor:pointer;margin-left:8px} @media(max-width:768px){.navbar .nav-inner{padding:10px 12px;gap:8px}.navbar .nav-links{gap:8px 12px}.navbar .nav-links a{font-size:10px}.navbar .nav-links small{font-size:9px}section[id],footer[id]{scroll-margin-top:220px}} </style><style>.navbar .nav-links a:focus-visible{outline:2px solid #b86b8b;outline-offset:3px}.site-contact button{background:#fff;color:#805c6b;border:1px solid #b86b8b;border-radius:3px;padding:3px 8px}.site-contact a{text-decoration:underline}.menu-grid .price{font-size:clamp(18px,3vw,30px);overflow-wrap:anywhere}@media(max-width:768px){.card{padding:24px}.hero{min-height:0}}</style></head>
+
+<body><nav id="navbar" class="navbar"><div class="nav-inner"><a class="logo" href="/">AMAMI SOUDA</a><div class="nav-links"><a href="/">HOME<small lang="ja">トップ</small></a><a href="/#about">ABOUT<small lang="ja">プロフィール</small></a><a href="/#philosophy">PHILOSOPHY<small lang="ja">仕事への思い</small></a><a href="/#partnership">EXPERTISE<small lang="ja">専門領域</small></a><a href="/how-i-work/">HOW I WORK<small lang="ja">サービス・料金</small></a><a href="/case-study/">CASE STUDY<small lang="ja">支援事例</small></a><a href="/articles/">ARTICLES<small lang="ja">執筆・インタビュー</small></a><a href="/lectures/">LECTURES<small lang="ja">講義・講演</small></a><a href="/#contact">CONTACT<small lang="ja">お問い合わせ</small></a></div></div></nav><section class="section "><div class="container"><div class="section-title">ARTICLES</div><h1>執筆・インタビュー</h1><h3>商品や人の背景にある価値を訪ねて。</h3><p>ものづくりや仕事の現場を訪ね、作り手の思想や技術、商品や事業が生まれた背景を取材しています。</p><p>また、さまざまな分野で活躍する人々の仕事観やキャリア、専門性にも関心を持ち、インタビューを通じて、その人ならではの価値や思いを言葉にしています。</p><p>バイヤーとしての視点を生かし、商品や事業、人の背景にある価値を発掘し、言葉にして届ける活動です。</p><p>地域や企業、作り手、さまざまな専門家との出会いを通じて、ものづくりや仕事への理解を深めています。</p></div></section><section class="section "><div class="container"><h2 style="font-family:Georgia,serif;font-size:26px;letter-spacing:2px;color:#b86b8b!important">LOCAL LETTER</h2><p style="font-size:13px">地域で暮らす人や働く人に焦点を当て、各地の取り組みや人々の思いを伝えるウェブメディア。</p><article style="border-top:1px solid #e5d6d9;padding-top:24px"><div class="section-title">INTERVIEW & WRITING</div><p>2026年12月19日　山梨県</p><h3>アトリエ インナーフレア</h3><p>インタビュー・執筆</p><h3>その経験が、夢への滑走路になる。山梨で可能性を広げた調香師の挑戦</h3><a href="https://localletter.jp/articles/atelierinnerfrare_komiyama">記事を読む →</a></article><p><a href="https://localletter.jp/writers/SODA_AMAMI">LOCAL LETTER 執筆記事一覧 →</a></p></div></section><section class="section "><div class="container"><div class="section-title">INTERVIEW SERVICE</div><h2>ブランド価値発掘インタビュー</h2><p>バイヤーの視点から、商品や事業、人の背景にある価値を発掘し、伝わる言葉に整理するサービスです。法人・事業者はもちろん、個人の方の仕事観や専門性を伝えるインタビューにも対応しています。</p><a class="button" href="/how-i-work/">サービス詳細・料金 →</a></div></section><section class="section cta"><div class="container"><div class="section-title">CONTACT</div><h2>お問い合わせ</h2><p>以下の皆様からのご相談を歓迎しています。</p><ul><li>メーカー・事業者・作り手</li><li>経営者・個人・独立した専門家</li><li>マーケティング会社</li><li>ブランディング会社</li><li>広告代理店・制作会社</li><li>メディア</li><li>大学・教育機関</li><li>行政・商工会議所・各種団体</li></ul><div class="site-contact"><p>ご相談・お問い合わせは、フォームまたはメールにて承ります。</p><p><a href="https://docs.google.com/forms/d/e/1FAIpQLSdKHjZFCKBdYUvNs9nVfA4Y4A_ahPOiopy85xj5TXxCrhJcRg/viewform" target="_blank" rel="noopener noreferrer" onclick="gtag('event','click_contact');">お問い合わせフォーム →</a></p><p><a href="mailto:daphnebuyer@gmail.com">daphnebuyer@gmail.com</a><button type="button" onclick="navigator.clipboard.writeText('daphnebuyer@gmail.com').then(()=>this.textContent='コピーしました').catch(()=>this.textContent='メールを選択してコピーしてください')">コピー</button></p></div></div></section><footer>© 2026 AMAMI SOUDA</footer></body></html>
